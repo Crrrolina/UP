@@ -1,0 +1,811 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6EE01783-2E4F-41AE-A234-828E13E1E849}|MosaicCompanyTests\\MosaicCompanyTests.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika\\mosaiccompanytests\\ordercreationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EE01783-2E4F-41AE-A234-828E13E1E849}|MosaicCompanyTests\\MosaicCompanyTests.csproj|solutionrelative:mosaiccompanytests\\ordercreationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EE01783-2E4F-41AE-A234-828E13E1E849}|MosaicCompanyTests\\MosaicCompanyTests.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika\\mosaiccompanytests\\calculationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EE01783-2E4F-41AE-A234-828E13E1E849}|MosaicCompanyTests\\MosaicCompanyTests.csproj|solutionrelative:mosaiccompanytests\\calculationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EE01783-2E4F-41AE-A234-828E13E1E849}|MosaicCompanyTests\\MosaicCompanyTests.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika\\mosaiccompanytests\\productiontests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EE01783-2E4F-41AE-A234-828E13E1E849}|MosaicCompanyTests\\MosaicCompanyTests.csproj|solutionrelative:mosaiccompanytests\\productiontests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EE01783-2E4F-41AE-A234-828E13E1E849}|MosaicCompanyTests\\MosaicCompanyTests.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika\\mosaiccompanytests\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EE01783-2E4F-41AE-A234-828E13E1E849}|MosaicCompanyTests\\MosaicCompanyTests.csproj|solutionrelative:mosaiccompanytests\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EE01783-2E4F-41AE-A234-828E13E1E849}|MosaicCompanyTests\\MosaicCompanyTests.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika\\mosaiccompanytests\\mosaiccompanytests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6EE01783-2E4F-41AE-A234-828E13E1E849}|MosaicCompanyTests\\MosaicCompanyTests.csproj|solutionrelative:mosaiccompanytests\\mosaiccompanytests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika\\mozaika\\services\\productionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\services\\productionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika\\mozaika\\services\\ordervalidationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\services\\ordervalidationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika\\mozaika\\services\\calculationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\services\\calculationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika\\mozaika\\deliveryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\deliveryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika\\mozaika\\archiveform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\archiveform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\ordercreationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\ordercreationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\calculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\calculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\calculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\calculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika\\mozaika\\calculationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\calculationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika\\mozaika\\archiveform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\archiveform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika\\mozaika\\deliveryform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\deliveryform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\ordercreationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\ordercreationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\ordercreationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\ordercreationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\productsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\productsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\productioncontrolform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\productioncontrolform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\partnersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\partnersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\materialsuppliersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\materialsuppliersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika\\mozaika\\employeesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\employeesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika\\mozaika\\deliveryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\deliveryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika\\mozaika\\archiveform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\archiveform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\analyticsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\analyticsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika\\mozaika\\stylemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\stylemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\productsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\productsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\productioncontrolform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\productioncontrolform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\partnersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\partnersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\materialsuppliersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\materialsuppliersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika\\mozaika\\employeesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\employeesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\comboboxitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\comboboxitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\analyticsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\analyticsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|h:\\\u0443\u043F 02.01\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 4\\mozaika\\mozaika\\employeesform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\employeesform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\materialsuppliersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\materialsuppliersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\productsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\productsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\analyticsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\analyticsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\productioncontrolform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\productioncontrolform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\mozaika\\partnersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECABD1C-943B-46E4-B9EA-6AED0DB3F7D9}|Mozaika\\Mozaika.csproj|solutionrelative:mozaika\\partnersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MosaicCompanyTests",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\MosaicCompanyTests\\MosaicCompanyTests.csproj",
+              "RelativeDocumentMoniker": "MosaicCompanyTests\\MosaicCompanyTests.csproj",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\MosaicCompanyTests\\MosaicCompanyTests.csproj",
+              "RelativeToolTip": "MosaicCompanyTests\\MosaicCompanyTests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-21T08:45:37.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MSTestSettings.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\MosaicCompanyTests\\MSTestSettings.cs",
+              "RelativeDocumentMoniker": "MosaicCompanyTests\\MSTestSettings.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\MosaicCompanyTests\\MSTestSettings.cs",
+              "RelativeToolTip": "MosaicCompanyTests\\MSTestSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:40:47.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductionTests.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\MosaicCompanyTests\\ProductionTests.cs",
+              "RelativeDocumentMoniker": "MosaicCompanyTests\\ProductionTests.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\MosaicCompanyTests\\ProductionTests.cs",
+              "RelativeToolTip": "MosaicCompanyTests\\ProductionTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:29:47.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderCreationTests.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\MosaicCompanyTests\\OrderCreationTests.cs",
+              "RelativeDocumentMoniker": "MosaicCompanyTests\\OrderCreationTests.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\MosaicCompanyTests\\OrderCreationTests.cs",
+              "RelativeToolTip": "MosaicCompanyTests\\OrderCreationTests.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwA0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:29:25.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductionService.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\Services\\ProductionService.cs",
+              "RelativeDocumentMoniker": "Mozaika\\Services\\ProductionService.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\Services\\ProductionService.cs",
+              "RelativeToolTip": "Mozaika\\Services\\ProductionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:27:30.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderValidationService.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\Services\\OrderValidationService.cs",
+              "RelativeDocumentMoniker": "Mozaika\\Services\\OrderValidationService.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\Services\\OrderValidationService.cs",
+              "RelativeToolTip": "Mozaika\\Services\\OrderValidationService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAswCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:27:12.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CalculationService.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\Services\\CalculationService.cs",
+              "RelativeDocumentMoniker": "Mozaika\\Services\\CalculationService.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\Services\\CalculationService.cs",
+              "RelativeToolTip": "Mozaika\\Services\\CalculationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:26:52.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CalculationTests.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\MosaicCompanyTests\\CalculationTests.cs",
+              "RelativeDocumentMoniker": "MosaicCompanyTests\\CalculationTests.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\MosaicCompanyTests\\CalculationTests.cs",
+              "RelativeToolTip": "MosaicCompanyTests\\CalculationTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:19:53.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CalculationForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\CalculationForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\CalculationForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\CalculationForm.cs",
+              "RelativeToolTip": "Mozaika\\CalculationForm.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAYwKwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:02:37.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DeliveryForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\DeliveryForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\DeliveryForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\DeliveryForm.cs",
+              "RelativeToolTip": "Mozaika\\DeliveryForm.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwCoAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T06:54:24.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ArchiveForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\ArchiveForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\ArchiveForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\ArchiveForm.cs",
+              "RelativeToolTip": "Mozaika\\ArchiveForm.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAkwCoAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T06:54:55.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderCreationForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\OrderCreationForm.Designer.cs",
+              "RelativeDocumentMoniker": "Mozaika\\OrderCreationForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\OrderCreationForm.Designer.cs",
+              "RelativeToolTip": "Mozaika\\OrderCreationForm.Designer.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAYwMMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:44:32.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CalculationForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\CalculationForm.Designer.cs",
+              "RelativeDocumentMoniker": "Mozaika\\CalculationForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\CalculationForm.Designer.cs",
+              "RelativeToolTip": "Mozaika\\CalculationForm.Designer.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAIwD4AAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:06:37.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DeliveryForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\DeliveryForm.Designer.cs",
+              "RelativeDocumentMoniker": "Mozaika\\DeliveryForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\DeliveryForm.Designer.cs",
+              "RelativeToolTip": "Mozaika\\DeliveryForm.Designer.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAYwJMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T06:54:35.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ArchiveForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\ArchiveForm.Designer.cs",
+              "RelativeDocumentMoniker": "Mozaika\\ArchiveForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\ArchiveForm.Designer.cs",
+              "RelativeToolTip": "Mozaika\\ArchiveForm.Designer.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAYwKAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T06:55:06.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderCreationForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\OrderCreationForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\OrderCreationForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\OrderCreationForm.cs",
+              "RelativeToolTip": "Mozaika\\OrderCreationForm.cs",
+              "ViewState": "AgIAACYBAAAAAAAAAAAYwFYBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:42:39.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CalculationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\CalculationForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\CalculationForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\CalculationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Mozaika\\CalculationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:02:34.287Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\ProductsForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\ProductsForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\ProductsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Mozaika\\ProductsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:04:21.846Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductionControlForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\ProductionControlForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\ProductionControlForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\ProductionControlForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Mozaika\\ProductionControlForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:45:00.24Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PartnersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\PartnersForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\PartnersForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\PartnersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Mozaika\\PartnersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:03:04.711Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderCreationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\OrderCreationForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\OrderCreationForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\OrderCreationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Mozaika\\OrderCreationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:42:21.971Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MaterialSuppliersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\MaterialSuppliersForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\MaterialSuppliersForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\MaterialSuppliersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Mozaika\\MaterialSuppliersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T06:58:40.554Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\MainForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\MainForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Mozaika\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T06:28:59.134Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\LoginForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\LoginForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Mozaika\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:41:40.74Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EmployeesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\EmployeesForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\EmployeesForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\EmployeesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Mozaika\\EmployeesForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T06:53:46.278Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DeliveryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\DeliveryForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\DeliveryForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\DeliveryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Mozaika\\DeliveryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T06:54:21.86Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ArchiveForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\ArchiveForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\ArchiveForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\ArchiveForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Mozaika\\ArchiveForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T06:54:51.365Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AnalyticsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\AnalyticsForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\AnalyticsForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\AnalyticsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Mozaika\\AnalyticsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:46:22.657Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "Mozaika\\MainForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\MainForm.Designer.cs",
+              "RelativeToolTip": "Mozaika\\MainForm.Designer.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAAAMEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T06:58:06.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "StyleManager.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\StyleManager.cs",
+              "RelativeDocumentMoniker": "Mozaika\\StyleManager.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\StyleManager.cs",
+              "RelativeToolTip": "Mozaika\\StyleManager.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAswEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T06:27:06.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Program.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\Program.cs",
+              "RelativeDocumentMoniker": "Mozaika\\Program.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\Program.cs",
+              "RelativeToolTip": "Mozaika\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:06:19.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ProductsForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\ProductsForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\ProductsForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\ProductsForm.cs",
+              "RelativeToolTip": "Mozaika\\ProductsForm.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAADwv2AAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:04:34.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ProductionControlForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\ProductionControlForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\ProductionControlForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\ProductionControlForm.cs",
+              "RelativeToolTip": "Mozaika\\ProductionControlForm.cs",
+              "ViewState": "AgIAAP8AAAAAAAAAAADwvyMBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:45:03.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PartnersForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\PartnersForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\PartnersForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\PartnersForm.cs",
+              "RelativeToolTip": "Mozaika\\PartnersForm.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAADwv0MAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:03:19.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "MaterialSuppliersForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\MaterialSuppliersForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\MaterialSuppliersForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\MaterialSuppliersForm.cs",
+              "RelativeToolTip": "Mozaika\\MaterialSuppliersForm.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAADwv7UAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T06:58:44.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\MainForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\MainForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\MainForm.cs",
+              "RelativeToolTip": "Mozaika\\MainForm.cs",
+              "ViewState": "AgIAAMgAAAAAAAAAAAA3wOsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T06:56:47.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\LoginForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\LoginForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\LoginForm.cs",
+              "RelativeToolTip": "Mozaika\\LoginForm.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAADwv04AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:41:45.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "EmployeesForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\EmployeesForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\EmployeesForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\EmployeesForm.cs",
+              "RelativeToolTip": "Mozaika\\EmployeesForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T06:53:51.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ComboBoxItem.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\ComboBoxItem.cs",
+              "RelativeDocumentMoniker": "Mozaika\\ComboBoxItem.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\ComboBoxItem.cs",
+              "RelativeToolTip": "Mozaika\\ComboBoxItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:05:20.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AnalyticsForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\AnalyticsForm.cs",
+              "RelativeDocumentMoniker": "Mozaika\\AnalyticsForm.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\AnalyticsForm.cs",
+              "RelativeToolTip": "Mozaika\\AnalyticsForm.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAADwv5YAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:46:26.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "EmployeesForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\EmployeesForm.Designer.cs",
+              "RelativeDocumentMoniker": "Mozaika\\EmployeesForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\EmployeesForm.Designer.cs",
+              "RelativeToolTip": "Mozaika\\EmployeesForm.Designer.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAiwEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T06:53:59.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "Mozaika\\LoginForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\LoginForm.Designer.cs",
+              "RelativeToolTip": "Mozaika\\LoginForm.Designer.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAkwJUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:41:59.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "MaterialSuppliersForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\MaterialSuppliersForm.Designer.cs",
+              "RelativeDocumentMoniker": "Mozaika\\MaterialSuppliersForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\MaterialSuppliersForm.Designer.cs",
+              "RelativeToolTip": "Mozaika\\MaterialSuppliersForm.Designer.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAADwv2MAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:02:07.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ProductsForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\ProductsForm.Designer.cs",
+              "RelativeDocumentMoniker": "Mozaika\\ProductsForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\ProductsForm.Designer.cs",
+              "RelativeToolTip": "Mozaika\\ProductsForm.Designer.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAADwv00AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:06:58.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AnalyticsForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\AnalyticsForm.Designer.cs",
+              "RelativeDocumentMoniker": "Mozaika\\AnalyticsForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\AnalyticsForm.Designer.cs",
+              "RelativeToolTip": "Mozaika\\AnalyticsForm.Designer.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAQwKgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:48:50.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ProductionControlForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\ProductionControlForm.Designer.cs",
+              "RelativeDocumentMoniker": "Mozaika\\ProductionControlForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\ProductionControlForm.Designer.cs",
+              "RelativeToolTip": "Mozaika\\ProductionControlForm.Designer.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAQwJMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:50:47.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "PartnersForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\PartnersForm.Designer.cs",
+              "RelativeDocumentMoniker": "Mozaika\\PartnersForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F 02.01\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 4\\Mozaika\\Mozaika\\PartnersForm.Designer.cs",
+              "RelativeToolTip": "Mozaika\\PartnersForm.Designer.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:06:49.194Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

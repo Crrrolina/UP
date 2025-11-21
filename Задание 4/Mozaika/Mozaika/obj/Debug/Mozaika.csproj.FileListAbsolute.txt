@@ -1,0 +1,13 @@
+H:\УП 02.01\Задание 4\Mozaika\Mozaika\obj\Debug\Mozaika.csproj.AssemblyReference.cache
+H:\УП 02.01\Задание 4\Mozaika\Mozaika\obj\Debug\Mozaika.Properties.Resources.resources
+H:\УП 02.01\Задание 4\Mozaika\Mozaika\obj\Debug\Mozaika.csproj.GenerateResource.cache
+H:\УП 02.01\Задание 4\Mozaika\Mozaika\obj\Debug\Mozaika.csproj.CoreCompileInputs.cache
+H:\УП 02.01\Задание 4\Mozaika\Mozaika\bin\Debug\Mozaika.exe.config
+H:\УП 02.01\Задание 4\Mozaika\Mozaika\bin\Debug\Mozaika.exe
+H:\УП 02.01\Задание 4\Mozaika\Mozaika\bin\Debug\Mozaika.pdb
+H:\УП 02.01\Задание 4\Mozaika\Mozaika\obj\Debug\Mozaika.exe
+H:\УП 02.01\Задание 4\Mozaika\Mozaika\obj\Debug\Mozaika.pdb
+H:\УП 02.01\Задание 4\Mozaika\Mozaika\obj\Debug\MosaicCompany.LoginForm.resources
+H:\УП 02.01\Задание 4\Mozaika\Mozaika\obj\Debug\MosaicCompany.CalculationForm.resources
+H:\УП 02.01\Задание 4\Mozaika\Mozaika\obj\Debug\MosaicCompany.ProductsForm.resources
+H:\УП 02.01\Задание 4\Mozaika\Mozaika\obj\Debug\Mozaika.exe.config

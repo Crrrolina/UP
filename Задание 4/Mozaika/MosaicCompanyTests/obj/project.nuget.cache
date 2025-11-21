@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "ah/dXQKXtds=",
+  "success": true,
+  "projectFilePath": "H:\\УП 02.01\\Задание 4\\Mozaika\\MosaicCompanyTests\\MosaicCompanyTests.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\222909071099-29\\.nuget\\packages\\coverlet.collector\\6.0.0\\coverlet.collector.6.0.0.nupkg.sha512",
+    "C:\\Users\\222909071099-29\\.nuget\\packages\\microsoft.codecoverage\\17.8.0\\microsoft.codecoverage.17.8.0.nupkg.sha512",
+    "C:\\Users\\222909071099-29\\.nuget\\packages\\microsoft.net.test.sdk\\17.8.0\\microsoft.net.test.sdk.17.8.0.nupkg.sha512",
+    "C:\\Users\\222909071099-29\\.nuget\\packages\\mstest.testadapter\\3.1.1\\mstest.testadapter.3.1.1.nupkg.sha512",
+    "C:\\Users\\222909071099-29\\.nuget\\packages\\mstest.testframework\\3.1.1\\mstest.testframework.3.1.1.nupkg.sha512"
+  ],
+  "logs": []
+}
